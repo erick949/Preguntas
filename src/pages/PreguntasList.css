@@ -1,0 +1,125 @@
+/* Contenedor principal */
+.preguntas-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  font-family: 'Inter', sans-serif;
+  color: #f3f4f6;
+  background: #111827;
+  border-radius: 1rem;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.7);
+}
+
+/* Header */
+.preguntas-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.preguntas-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #14b8a6;
+  text-shadow: 0 0 8px rgba(20,184,166,0.5);
+}
+
+/* Botones */
+.btn-primary {
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, #14b8a6, #0d9488);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #0d9488, #0f766e);
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 25px rgba(20,184,166,0.6);
+}
+
+.btn-secondary {
+  padding: 0.4rem 0.8rem;
+  background: #1f2937;
+  color: #d1d5db;
+  border: 1px solid #374151;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background: #374151;
+  border-color: #14b8a6;
+  transform: translateY(-1px) scale(1.02);
+}
+
+/* Lista de preguntas */
+.preguntas-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.pregunta-card {
+  background: #1e293b;
+  padding: 1rem 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pregunta-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(20,184,166,0.4);
+}
+
+/* Contenido de cada pregunta */
+.pregunta-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.pregunta-text {
+  font-weight: 600;
+  font-size: 1.125rem;
+  color: #f3f4f6;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.pregunta-text:hover {
+  color: #14b8a6;
+  text-shadow: 0 0 6px rgba(20,184,166,0.5);
+}
+
+.pregunta-opciones {
+  font-size: 0.875rem;
+  color: #9ca3af;
+  margin-top: 0.25rem;
+}
+
+.pregunta-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Mensajes */
+.pregunta-empty {
+  color: #6b7280;
+  font-style: italic;
+}
+
+.preguntas-loading,
+.preguntas-error {
+  text-align: center;
+  padding: 2rem;
+  font-style: italic;
+  color: #9ca3af;
+}
