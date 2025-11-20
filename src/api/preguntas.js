@@ -1,4 +1,5 @@
-const BASE_URL = 'http://127.0.0.1:8000/api/preguntas/'
+
+const BASE_URL = import.meta.env.VITE_BASE_URL;
                 
 async function request(path = '', options = {}) {
   const res = await fetch(BASE_URL + path, {
